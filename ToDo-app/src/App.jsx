@@ -14,7 +14,7 @@ function App() {
         return;
       }
       
-      setTask([...tasks, task]);
+      setTasks([...tasks, task]);
 
       setTask("");
 
@@ -47,7 +47,7 @@ function App() {
               <div className='task' key={index}>
 
                 <p>{item}</p>
-                <button onClick={()=> deleteTask(index)}> Delete</button>
+                <button className='clicky' onClick={()=> deleteTask(index)}> Delete</button>
               </div>
               
           
